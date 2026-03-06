@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #facc15; /* Neo-brutalist strong yellow background */
+  color: #000;
+}
+
+input,
+textarea {
+  color: #000;
+}
